@@ -3,7 +3,7 @@ unit XT;
 interface
 
 uses
-  ctypes, x, xlib, xutil,xresource;
+  ctypes, x, xlib, xutil, xresource;
 
 const
   {$IFDEF Linux}

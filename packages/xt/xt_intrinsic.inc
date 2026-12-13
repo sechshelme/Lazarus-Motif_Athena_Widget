@@ -584,7 +584,6 @@ const
   XtVaNestedList = 'XtVaNestedList';
   XtVaTypedArg = 'XtVaTypedArg';
 
-//  function XtVaCreateArgsList(para1:TXtPointer; args:array of const):TXtVarArgsList;cdecl;external libXt;
   function XtVaCreateArgsList(para1:TXtPointer):TXtVarArgsList;cdecl; varargs external libXt;
   {************************************************************
    *
